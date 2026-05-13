@@ -4,10 +4,12 @@ import {
   tutorials,
   tutorialCategories,
   useCaseCategoryList,
+  landingPages,
+  landingCategoryList,
   type Tutorial,
 } from "../data";
 
-type Tab = "use-cases" | "tutorials";
+type Tab = "use-cases" | "tutorials" | "landing-pages";
 
 // ───────── Icons (inline so we don't pull in a lib) ─────────
 function Icon({
@@ -113,6 +115,30 @@ const ZapIcon = ({ size = 14 }: { size?: number }) => (
   <Icon size={size} d={<><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></>} />
 );
 
+const GlobeIcon = ({ size = 16 }: { size?: number }) => (
+  <Icon size={size} d={<><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></>} />
+);
+const ScaleIcon = ({ size = 14 }: { size?: number }) => (
+  <Icon size={size} d={<><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /><path d="M7 21h10" /><path d="M12 3v18" /><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" /></>} />
+);
+const TemplateIcon = ({ size = 14 }: { size?: number }) => (
+  <Icon size={size} d={<><rect x="3" y="3" width="18" height="18" rx="2" ry="2" /><line x1="3" y1="9" x2="21" y2="9" /><line x1="9" y1="21" x2="9" y2="9" /></>} />
+);
+const TargetIcon = ({ size = 14 }: { size?: number }) => (
+  <Icon size={size} d={<><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></>} />
+);
+const HashIcon = ({ size = 14 }: { size?: number }) => (
+  <Icon size={size} d={<><line x1="4" y1="9" x2="20" y2="9" /><line x1="4" y1="15" x2="20" y2="15" /><line x1="10" y1="3" x2="8" y2="21" /><line x1="16" y1="3" x2="14" y2="21" /></>} />
+);
+
+const landingIcons: Record<string, React.FC<{ size?: number }>> = {
+  All: LayersIcon,
+  Comparison: ScaleIcon,
+  Template: TemplateIcon,
+  Audience: TargetIcon,
+  Topic: HashIcon,
+};
+
 const useCaseIcons: Record<string, React.FC<{ size?: number }>> = {
   All: LayersIcon,
   Sales: TrendingUpIcon,
@@ -130,6 +156,7 @@ const tutorialIcons: Record<string, React.FC<{ size?: number }>> = {
 
 const ucFilters = ["All", ...useCaseCategoryList];
 const tutFilters = ["All", ...tutorialCategories];
+const landingFilters = ["All", ...landingCategoryList];
 
 const STUDIO_URL = "https://studio.lyzr.ai/";
 const ARCHITECT_URL = "https://architect.new/";
@@ -291,6 +318,8 @@ export default function Resources() {
   const [ucQuery, setUcQuery] = useState("");
   const [tutCategory, setTutCategory] = useState<string>("All");
   const [tutQuery, setTutQuery] = useState("");
+  const [lpCategory, setLpCategory] = useState<string>("All");
+  const [lpQuery, setLpQuery] = useState("");
 
   const filteredUseCases = useMemo(() => {
     const q = ucQuery.trim().toLowerCase();
@@ -303,6 +332,18 @@ export default function Resources() {
       return matchesQ && matchesC;
     });
   }, [ucQuery, ucCategory]);
+
+  const filteredLandingPages = useMemo(() => {
+    const q = lpQuery.trim().toLowerCase();
+    return landingPages.filter((p) => {
+      const matchesQ =
+        !q ||
+        p.title.toLowerCase().includes(q) ||
+        p.description.toLowerCase().includes(q);
+      const matchesC = lpCategory === "All" || p.category === lpCategory;
+      return matchesQ && matchesC;
+    });
+  }, [lpQuery, lpCategory]);
 
   const filteredTutorials: Tutorial[] = useMemo(() => {
     const q = tutQuery.trim().toLowerCase();
@@ -341,6 +382,18 @@ export default function Resources() {
                 Tutorials
                 <span className="tab-count">{tutorials.length}</span>
               </button>
+              {/* Landing Pages tab hidden for now
+              <button
+                role="tab"
+                aria-selected={tab === "landing-pages"}
+                className={"tab" + (tab === "landing-pages" ? " active" : "")}
+                onClick={() => setTab("landing-pages")}
+              >
+                <GlobeIcon size={16} />
+                Landing Pages
+                <span className="tab-count">{landingPages.length}</span>
+              </button>
+              */}
             </div>
           </header>
 
@@ -375,6 +428,52 @@ export default function Resources() {
                         </div>
                         <h3>{p.title}</h3>
                         <p>{p.description}</p>
+                      </a>
+                    );
+                  })}
+                </div>
+              )}
+            </section>
+          )}
+
+          {tab === "landing-pages" && (
+            <section>
+              <Toolbar
+                query={lpQuery}
+                onQuery={setLpQuery}
+                placeholder="Search landing pages..."
+                filters={landingFilters}
+                active={lpCategory}
+                onFilter={setLpCategory}
+                icons={landingIcons}
+              />
+              {filteredLandingPages.length === 0 ? (
+                <div className="empty">No landing pages match your filters.</div>
+              ) : (
+                <div className="lp-list">
+                  {filteredLandingPages.map((p) => {
+                    const I = landingIcons[p.category] ?? LayersIcon;
+                    return (
+                      <a
+                        key={p.slug}
+                        href={`/landing-pages/${p.file}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="lp-row"
+                      >
+                        <div className="lp-icon">
+                          <I size={16} />
+                        </div>
+                        <div className="lp-body">
+                          <div className="lp-row-head">
+                            <h3>{p.title}</h3>
+                            <span className="lp-tag">{p.category}</span>
+                          </div>
+                          <p>{p.description}</p>
+                        </div>
+                        <span className="lp-arrow">
+                          <ArrowUpRightIcon />
+                        </span>
                       </a>
                     );
                   })}

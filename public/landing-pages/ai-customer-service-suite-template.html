@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Customer Service Suite Template | No-Code AI Support Portal — Architect</title>
+<meta name="description" content="Build an AI-powered omnichannel customer service portal with chat, voice, and email agents. No code needed. Real-time sentiment analysis, auto-escalation, analytics dashboard. Free template.">
+<meta name="keywords" content="AI customer service platform, no-code AI agent builder, AI support portal template, omnichannel customer service, AI chatbot builder, customer service automation, AI voice support, sentiment analysis, customer service dashboard">
+<link rel="canonical" href="https://www.architect.new/templates/ai-customer-service-suite">
+<meta property="og:title" content="AI Customer Service Suite Template — Architect">
+<meta property="og:description" content="Deploy an AI-powered omnichannel customer service portal with chat, voice, and email agents. No code required.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AI Customer Service Suite","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"AI-powered omnichannel customer service platform template with AI chat, voice, email agents, sentiment analysis, and analytics dashboard.","featureList":["AI Chat Support Agent","AI Voice Support Agent","AI Email Triage","Real-time Sentiment Analysis","Automated Escalation","Analytics Dashboard","Knowledge Base Management"],"creator":{"@type":"Organization","name":"Architect","url":"https://www.architect.new"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an AI customer service portal?","acceptedAnswer":{"@type":"Answer","text":"An AI customer service portal uses AI agents to handle support across chat, voice, and email. It automates ticket resolution, provides sentiment analysis, and escalates complex issues to humans."}},{"@type":"Question","name":"Can I build an AI customer service app without coding?","acceptedAnswer":{"@type":"Answer","text":"Yes. Architect lets you create AI customer service applications from plain language. This template gives you a production-ready starting point with chat, voice, email agents, analytics, and admin panel."}},{"@type":"Question","name":"How does the AI Customer Service Suite work?","acceptedAnswer":{"@type":"Answer","text":"The template deploys omnichannel support with AI agents for chat, voice, and email. Includes ticket routing, sentiment analysis, smart escalation, knowledge base, and performance analytics."}},{"@type":"Question","name":"What is Architect?","acceptedAnswer":{"@type":"Answer","text":"Architect is an AI-native app builder that creates applications from natural language descriptions. Unlike drag-and-drop tools, it generates production-ready apps with AI agents, databases, and dashboards from a single prompt."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Build an AI Customer Service Portal","step":[{"@type":"HowToStep","name":"Start with the Template","text":"Open the template or describe your ideal customer service app."},{"@type":"HowToStep","name":"Customize AI Agents","text":"Configure agents for chat, voice, email. Set escalation rules and knowledge base."},{"@type":"HowToStep","name":"Deploy and Monitor","text":"Launch and monitor through built-in analytics with real-time metrics."}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white-amber:#F3EFEA;--cream:#E3D0C2;--ferra:#71514F;--congo:#4A2F2D;
+  --lyzr-black:#27272A;--white:#FFFFFF;--accent-warm:#EC7843;
+  --green:#3D8C6C;--cool:#4A6FA8;--insight:#7A639D;
+  --bg:var(--white-amber);--text:var(--lyzr-black);--text-sec:#78716C;--text-dim:#A8A29E;
+  --border:var(--cream);--border-light:#EDE6DC;
+  --radius:10px;--radius-lg:14px;--radius-xl:18px;
+  --font-display:'Playfair Display',Georgia,serif;
+  --font-body:'Noto Sans',system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);color:var(--text);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(243,239,234,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--border-light)}
+.nav-inner{max-width:1080px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
+.nav-logo-mark{width:32px;height:32px;border-radius:8px;overflow:hidden;flex-shrink:0}
+.nav-logo-mark img{width:100%;height:100%;object-fit:cover;display:block}
+.nav-logo span{font-family:var(--font-body);font-weight:700;font-size:1.05rem;letter-spacing:-.02em}
+.nav-r{display:flex;align-items:center;gap:20px}
+.nav-r a{font-size:.85rem;color:var(--text-sec);text-decoration:none;font-weight:500;transition:color .2s}
+.nav-r a:hover{color:var(--text)}
+.nav-r a.btn-ferra{color:#FFFFFF !important}
+.nav-r a.btn-ferra:hover{color:#FFFFFF !important}
+
+.btn{display:inline-flex;align-items:center;gap:7px;padding:10px 22px;border-radius:50px;font-family:var(--font-body);font-weight:600;font-size:.85rem;text-decoration:none;transition:all .2s;cursor:pointer;border:none;line-height:1.4}
+.btn-ferra{background:var(--ferra);color:#FFFFFF}
+.btn-ferra:hover{background:var(--congo);transform:translateY(-1px);box-shadow:0 4px 16px rgba(74,47,45,.2)}
+.btn-dark{background:var(--lyzr-black);color:#FFFFFF}
+.btn-dark:hover{background:#1a1a1c;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--text);border:1.5px solid var(--border)}
+.btn-ghost:hover{border-color:var(--ferra);background:rgba(113,81,79,.04)}
+.btn-lg{padding:13px 28px;font-size:.9rem}
+.btn-xl{padding:16px 36px;font-size:.92rem}
+
+/* HERO */
+.hero{padding:140px 28px 72px;text-align:center;position:relative}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;height:500px;background:linear-gradient(180deg,var(--cream) 0%,var(--bg) 100%);opacity:.35;pointer-events:none}
+.hero>*{position:relative}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(113,81,79,.06);border:1px solid rgba(113,81,79,.14);color:var(--ferra);padding:8px 18px;border-radius:50px;font-size:.8rem;font-weight:600;margin-bottom:28px;animation:fadeUp .5s ease both}
+.hero-badge svg{width:16px;height:16px;stroke:var(--ferra)}
+.hero h1{font-family:var(--font-display);font-size:clamp(2.2rem,4.8vw,3.2rem);font-weight:500;line-height:1.18;max-width:740px;margin:0 auto 20px;animation:fadeUp .5s .1s ease both}
+.hero h1 em{font-style:italic;color:var(--ferra)}
+.hero-sub{font-size:1.02rem;color:var(--text-sec);max-width:540px;margin:0 auto 36px;font-weight:400;line-height:1.65;animation:fadeUp .5s .2s ease both}
+.hero-actions{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;animation:fadeUp .5s .3s ease both}
+.hero-meta{display:flex;align-items:center;justify-content:center;gap:28px;margin-top:24px;animation:fadeUp .5s .4s ease both}
+.hero-meta-item{display:flex;align-items:center;gap:5px;font-size:.82rem;color:var(--text-dim)}
+.hero-meta-item svg{width:15px;height:15px;stroke:var(--green)}
+
+/* PREVIEW */
+.preview-section{padding:0 28px 72px;animation:fadeUp .6s .5s ease both}
+.preview-wrap{max-width:1040px;margin:0 auto;border-radius:var(--radius-xl);overflow:hidden;box-shadow:0 8px 40px rgba(74,47,45,.08);border:1.5px solid var(--border)}
+.preview-bar{background:var(--white);padding:12px 18px;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--border-light)}
+.preview-dot{width:10px;height:10px;border-radius:50%}
+.preview-dot:nth-child(1){background:#E8837C}
+.preview-dot:nth-child(2){background:#E8C87C}
+.preview-dot:nth-child(3){background:#7CC88E}
+.preview-url{flex:1;margin-left:10px;background:rgba(243,239,234,.6);padding:5px 12px;border-radius:6px;font-size:.72rem;color:var(--text-dim);font-family:monospace}
+
+/* Dashboard Mock */
+.dash{display:grid;grid-template-columns:200px 1fr;min-height:440px;font-size:.78rem;background:var(--white-amber)}
+.dash-sb{background:var(--white);border-right:1px solid var(--border-light);padding:20px 14px}
+.dash-sb-brand{font-family:var(--font-display);font-weight:600;font-size:.92rem;color:var(--ferra);margin-bottom:2px}
+.dash-sb-sub{font-size:.68rem;color:var(--text-dim);margin-bottom:16px}
+.dash-sb-tabs{display:flex;background:rgba(243,239,234,.6);border-radius:6px;margin-bottom:16px;overflow:hidden}
+.dash-sb-tab{flex:1;text-align:center;padding:6px;font-size:.7rem;font-weight:500;color:var(--text-sec)}
+.dash-sb-tab.active{background:var(--white);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.05);border-radius:5px}
+.dash-nav{list-style:none}
+.dash-nav li{padding:8px 10px;border-radius:7px;margin-bottom:1px;color:var(--text-sec);font-weight:500;display:flex;align-items:center;gap:8px;font-size:.77rem}
+.dash-nav li svg{width:15px;height:15px;opacity:.6}
+.dash-nav li.active{background:var(--ferra);color:var(--white)}
+.dash-nav li.active svg{opacity:1}
+.dash-agents{margin-top:18px;padding-top:12px;border-top:1px solid var(--border-light)}
+.dash-agents-t{font-size:.65rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:.06em;font-weight:700;margin-bottom:6px}
+.dash-ai{display:flex;align-items:center;gap:6px;padding:4px 0;font-size:.72rem;color:var(--text-sec)}
+.dash-ai-dot{width:5px;height:5px;border-radius:50%;background:var(--green)}
+
+.dash-main{padding:20px 24px}
+.dash-hdr{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.dash-title{font-family:var(--font-display);font-weight:600;font-size:1.05rem}
+.dash-subtitle{font-size:.7rem;color:var(--text-dim)}
+.dash-refresh{display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:7px;background:var(--white);border:1px solid var(--border-light);font-size:.72rem;font-weight:500;color:var(--text-sec)}
+.dash-refresh svg{width:13px;height:13px}
+
+.dash-metrics{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:16px}
+.dash-m{background:var(--white);border-radius:var(--radius);padding:14px;text-align:center;border:1px solid var(--border-light)}
+.dash-m-icon{margin-bottom:5px}
+.dash-m-icon svg{width:18px;height:18px;stroke:var(--ferra)}
+.dash-m-val{font-family:var(--font-display);font-weight:600;font-size:1.2rem}
+.dash-m-lbl{font-size:.65rem;color:var(--text-dim);margin-top:1px}
+
+.dash-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.dash-card{background:var(--white);border-radius:var(--radius);padding:14px;border:1px solid var(--border-light)}
+.dash-card-t{font-weight:600;font-size:.8rem;margin-bottom:10px}
+
+.ch-row{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.ch-name{width:36px;font-weight:500;font-size:.74rem}
+.ch-bar-bg{flex:1;height:7px;border-radius:4px;background:rgba(243,239,234,.8)}
+.ch-bar{height:100%;border-radius:4px}
+.ch-bar.chat{width:92%;background:var(--ferra)}
+.ch-bar.email{width:87%;background:var(--cool)}
+.ch-bar.voice{width:84%;background:var(--congo)}
+.ch-stat{font-size:.68rem;color:var(--text-dim);white-space:nowrap}
+
+.res-rate{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.res-badge{background:rgba(61,140,108,.1);color:var(--green);padding:2px 8px;border-radius:50px;font-size:.74rem;font-weight:700}
+.res-bar-bg{flex:1;height:8px;border-radius:4px;background:rgba(243,239,234,.8);overflow:hidden}
+.res-bar{height:100%;width:87%;background:var(--green);border-radius:4px}
+.res-stats{display:flex;gap:16px;margin-top:6px}
+.res-stat{font-size:.72rem;display:flex;align-items:center;gap:4px;color:var(--text-sec)}
+.res-dot{width:6px;height:6px;border-radius:50%}
+.res-dot.resolved{background:var(--green)}
+.res-dot.escalated{background:var(--accent-warm)}
+
+.top-list{list-style:none}
+.top-list li{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:.74rem;color:var(--text-sec)}
+.issue-num{width:20px;height:20px;border-radius:50%;background:rgba(113,81,79,.08);color:var(--ferra);display:flex;align-items:center;justify-content:center;font-size:.64rem;font-weight:700;flex-shrink:0}
+.rec-check{flex-shrink:0;width:16px;height:16px}
+.rec-check svg{width:100%;height:100%;stroke:var(--green)}
+
+/* SECTIONS */
+.section{padding:72px 28px}
+.container{max-width:1080px;margin:0 auto}
+.sec-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--ferra);margin-bottom:10px;display:flex;align-items:center;gap:6px}
+.sec-heading{font-family:var(--font-display);font-size:clamp(1.6rem,3vw,2.1rem);font-weight:500;line-height:1.22;margin-bottom:10px}
+.sec-heading em{font-style:italic;color:var(--ferra)}
+.sec-desc{font-size:.95rem;color:var(--text-sec);max-width:520px;line-height:1.6}
+
+/* FEATURES */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.feat-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:28px 24px;transition:all .25s;position:relative;overflow:hidden}
+.feat-card:hover{border-color:var(--ferra);box-shadow:0 4px 20px rgba(113,81,79,.06)}
+.feat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2.5px;background:var(--ferra);opacity:0;transition:opacity .25s}
+.feat-card:hover::before{opacity:1}
+.feat-icon{width:42px;height:42px;border-radius:var(--radius);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.feat-icon svg{width:20px;height:20px}
+.feat-icon.fi-chat{background:rgba(113,81,79,.08)}.feat-icon.fi-chat svg{stroke:var(--ferra)}
+.feat-icon.fi-voice{background:rgba(74,111,168,.08)}.feat-icon.fi-voice svg{stroke:var(--cool)}
+.feat-icon.fi-email{background:rgba(61,140,108,.08)}.feat-icon.fi-email svg{stroke:var(--green)}
+.feat-icon.fi-sent{background:rgba(236,120,67,.06)}.feat-icon.fi-sent svg{stroke:var(--accent-warm)}
+.feat-icon.fi-dash{background:rgba(122,99,157,.08)}.feat-icon.fi-dash svg{stroke:var(--insight)}
+.feat-icon.fi-kb{background:rgba(74,47,45,.06)}.feat-icon.fi-kb svg{stroke:var(--congo)}
+.feat-card h3{font-family:var(--font-display);font-weight:500;font-size:1.05rem;margin-bottom:8px}
+.feat-card p{font-size:.86rem;color:var(--text-sec);line-height:1.6}
+.feat-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
+.feat-tag{background:rgba(243,239,234,.8);color:var(--text-dim);padding:3px 9px;border-radius:50px;font-size:.68rem;font-weight:500}
+
+/* STEPS */
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:40px;position:relative}
+.steps-grid::before{content:'';position:absolute;top:32px;left:16%;right:16%;height:1.5px;background:var(--border)}
+.step{text-align:center;position:relative}
+.step-num{width:48px;height:48px;border-radius:50%;background:var(--white);border:2px solid var(--ferra);color:var(--ferra);font-family:var(--font-display);font-weight:600;font-size:1.1rem;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;position:relative;z-index:1}
+.step h3{font-family:var(--font-display);font-weight:500;font-size:1.02rem;margin-bottom:6px}
+.step p{font-size:.86rem;color:var(--text-sec);line-height:1.6;max-width:280px;margin:0 auto}
+
+/* AGENTS dark section */
+.section-dark{background:var(--congo);color:var(--white-amber)}
+.section-dark .sec-label{color:var(--cream)}
+.section-dark .sec-heading{color:var(--white-amber)}
+.section-dark .sec-heading em{color:var(--cream)}
+.section-dark .sec-desc{color:rgba(243,239,234,.55)}
+.agents-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
+.agent-card{border-radius:var(--radius-lg);padding:28px 24px;background:rgba(113,81,79,.2);border:1px solid rgba(227,208,194,.12);transition:all .25s}
+.agent-card:hover{background:rgba(113,81,79,.28);border-color:rgba(227,208,194,.2)}
+.agent-hdr{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.agent-avatar{width:38px;height:38px;border-radius:8px;display:flex;align-items:center;justify-content:center}
+.agent-avatar svg{width:18px;height:18px}
+.agent-avatar.aa-chat{background:rgba(227,208,194,.15)}.agent-avatar.aa-chat svg{stroke:var(--cream)}
+.agent-avatar.aa-voice{background:rgba(74,111,168,.15)}.agent-avatar.aa-voice svg{stroke:#8DB4E8}
+.agent-avatar.aa-email{background:rgba(61,140,108,.15)}.agent-avatar.aa-email svg{stroke:#7FC8A8}
+.agent-avatar.aa-sent{background:rgba(236,120,67,.12)}.agent-avatar.aa-sent svg{stroke:#F0A880}
+.agent-avatar.aa-analytics{background:rgba(122,99,157,.15)}.agent-avatar.aa-analytics svg{stroke:#B8A8D0}
+.agent-avatar.aa-sender{background:rgba(227,208,194,.1)}.agent-avatar.aa-sender svg{stroke:var(--cream)}
+.agent-name{font-family:var(--font-display);font-weight:500;font-size:1rem;color:var(--white-amber)}
+.agent-status{display:flex;align-items:center;gap:5px;font-size:.72rem;color:rgba(243,239,234,.45)}
+.agent-status-dot{width:5px;height:5px;border-radius:50%;background:#7FC8A8}
+.agent-desc{font-size:.84rem;color:rgba(243,239,234,.5);line-height:1.6;margin-bottom:12px}
+.agent-caps{display:flex;flex-wrap:wrap;gap:5px}
+.agent-cap{padding:3px 10px;border-radius:50px;background:rgba(243,239,234,.06);border:1px solid rgba(243,239,234,.08);font-size:.7rem;color:rgba(243,239,234,.4)}
+
+/* STATS */
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.stat-card{text-align:center;background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:28px 16px}
+.stat-val{font-family:var(--font-display);font-weight:600;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--ferra)}
+.stat-lbl{font-size:.86rem;color:var(--text-sec);margin-top:4px}
+
+/* FAQ */
+.faq-list{max-width:640px;margin:36px auto 0}
+.faq-item{border-bottom:1.5px solid var(--border)}
+.faq-q{padding:20px 0;font-family:var(--font-display);font-size:1rem;font-weight:500;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq-tog{width:26px;height:26px;border-radius:50%;background:rgba(113,81,79,.06);border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;transition:all .3s;flex-shrink:0}
+.faq-tog svg{width:12px;height:12px;stroke:var(--ferra);transition:transform .3s}
+.faq-item.open .faq-tog{background:rgba(113,81,79,.1)}
+.faq-item.open .faq-tog svg{transform:rotate(45deg)}
+.faq-a{font-size:.88rem;color:var(--text-sec);line-height:1.65;max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease}
+.faq-item.open .faq-a{max-height:300px;padding-bottom:20px}
+
+/* CTA */
+.cta{padding:96px 28px;text-align:center;position:relative}
+.cta::before{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:600px;height:300px;background:radial-gradient(ellipse,rgba(113,81,79,.04),transparent 70%);pointer-events:none}
+.cta .sec-heading{max-width:500px;margin:0 auto 10px}
+.cta .sec-desc{margin:0 auto 32px}
+.cta-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+.footer{border-top:1.5px solid var(--border);padding:32px 28px;text-align:center;font-size:.78rem;color:var(--text-dim)}
+.footer a{color:var(--ferra);text-decoration:none}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.fin{opacity:0;transform:translateY(16px);transition:all .45s ease}
+.fin.vis{opacity:1;transform:translateY(0)}
+
+@media(max-width:900px){
+  .feat-grid,.steps-grid,.agents-grid,.stats-grid{grid-template-columns:1fr}
+  .dash{grid-template-columns:1fr}
+  .dash-sb{display:none}
+  .dash-metrics{grid-template-columns:repeat(3,1fr)}
+  .dash-grid{grid-template-columns:1fr}
+  .steps-grid::before{display:none}
+  .nav-r a:not(.btn){display:none}
+  .hero h1{font-size:2rem}
+  .sec-heading{font-size:1.5rem}
+  .agents-grid{gap:12px}
+}
+@media(max-width:560px){
+  .hero{padding:110px 18px 48px}
+  .hero h1{font-size:1.7rem;max-width:100%}
+  .hero-sub{font-size:.9rem;max-width:100%}
+  .section{padding:48px 18px}
+  .hero-actions{flex-direction:column;width:100%}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .hero-meta{flex-direction:column;gap:8px}
+  .hero-meta-item{font-size:.78rem}
+  .hero-badge{font-size:.74rem;padding:6px 14px}
+  .dash-metrics{grid-template-columns:repeat(2,1fr)}
+  .dash-main{padding:16px 14px}
+  .dash-m{padding:10px 8px}
+  .dash-m-val{font-size:1rem}
+  .dash-hdr{flex-direction:column;align-items:flex-start;gap:8px}
+  .preview-section{padding:0 18px 48px}
+  .feat-card{padding:22px 18px}
+  .feat-grid{gap:12px}
+  .step{padding:0 8px}
+  .step p{max-width:100%;font-size:.84rem}
+  .agent-card{padding:22px 18px}
+  .agent-desc{font-size:.8rem}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .stat-card{padding:22px 12px}
+  .stat-val{font-size:1.5rem}
+  .faq-q{font-size:.92rem}
+  .faq-a{font-size:.84rem}
+  .cta{padding:64px 18px}
+  .cta .sec-heading{font-size:1.4rem}
+  .cta-actions{flex-direction:column;width:100%}
+  .cta-actions .btn{width:100%;justify-content:center}
+  .nav-inner{padding:10px 16px}
+  .nav-logo span{font-size:.92rem}
+  .sec-desc{font-size:.88rem}
+  .footer{padding:24px 18px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-inner">
+  <a href="https://www.architect.new" class="nav-logo"><div class="nav-logo-mark"><img src="data:image/png;base64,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" alt="Lyzr AI"></div><span>Architect</span></a>
+  <div class="nav-r"><a href="https://www.architect.new/templates">Templates</a><a href="https://docs.architect.new">Docs</a><a href="https://www.architect.new/pricing">Pricing</a><a href="https://www.architect.new/signup" class="btn btn-ferra">Start Free</a></div>
+</div></nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg>Free Template — No Code Required</div>
+  <h1>AI Customer Service Suite: Build Your <em>Intelligent</em> Support Portal</h1>
+  <p class="hero-sub">Deploy an AI-powered omnichannel customer service platform with chat, voice, and email agents — complete with sentiment analysis, smart escalation, and analytics.</p>
+  <div class="hero-actions">
+    <a href="https://www.architect.new/signup?template=ai-customer-service-suite" class="btn btn-dark btn-xl">Use This Template Free <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <a href="#preview" class="btn btn-ghost btn-lg">See Live Preview</a>
+  </div>
+  <div class="hero-meta">
+    <div class="hero-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>7 AI Agents</div>
+    <div class="hero-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>Admin + Support Panels</div>
+    <div class="hero-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>Deploy in 5 Minutes</div>
+  </div>
+</section>
+
+<!-- PREVIEW -->
+<section class="preview-section" id="preview">
+  <div class="preview-wrap">
+    <div class="preview-bar"><div class="preview-dot"></div><div class="preview-dot"></div><div class="preview-dot"></div><div class="preview-url">app.yourdomain.com/dashboard</div></div>
+    <div class="dash">
+      <div class="dash-sb">
+        <div class="dash-sb-brand">Lyzr AI</div>
+        <div class="dash-sb-sub">Customer Service Platform</div>
+        <div class="dash-sb-tabs"><div class="dash-sb-tab active">Support</div><div class="dash-sb-tab">Admin</div></div>
+        <ul class="dash-nav">
+          <li class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Dashboard</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h.01"/><path d="M7 20v-4"/><path d="M12 20v-8"/><path d="M17 20V8"/><path d="M22 4v16"/></svg>Sentiment</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>Analytics</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>Reports</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>Knowledge Base</li>
+        </ul>
+        <div class="dash-agents">
+          <div class="dash-agents-t">AI Agents</div>
+          <div class="dash-ai"><span class="dash-ai-dot"></span> Chat Support</div>
+          <div class="dash-ai"><span class="dash-ai-dot"></span> Voice Support</div>
+          <div class="dash-ai"><span class="dash-ai-dot"></span> Email Triage</div>
+          <div class="dash-ai"><span class="dash-ai-dot"></span> Sentiment Analysis</div>
+          <div class="dash-ai"><span class="dash-ai-dot"></span> Analytics Manager</div>
+        </div>
+      </div>
+      <div class="dash-main">
+        <div class="dash-hdr"><div><div class="dash-title">Dashboard</div><div class="dash-subtitle">Weekly performance metrics</div></div><div class="dash-refresh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>Refresh</div></div>
+        <div class="dash-metrics">
+          <div class="dash-m"><div class="dash-m-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div class="dash-m-val">1,247</div><div class="dash-m-lbl">Total Tickets</div></div>
+          <div class="dash-m"><div class="dash-m-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div><div class="dash-m-val">1,089</div><div class="dash-m-lbl">Resolved</div></div>
+          <div class="dash-m"><div class="dash-m-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div><div class="dash-m-val">43</div><div class="dash-m-lbl">Escalated</div></div>
+          <div class="dash-m"><div class="dash-m-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div class="dash-m-val">2m 34s</div><div class="dash-m-lbl">Avg Response</div></div>
+          <div class="dash-m"><div class="dash-m-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="dash-m-val">4.6/5</div><div class="dash-m-lbl">CSAT Score</div></div>
+        </div>
+        <div class="dash-grid">
+          <div class="dash-card"><div class="dash-card-t">Channel Breakdown</div>
+            <div class="ch-row"><span class="ch-name">Chat</span><div class="ch-bar-bg"><div class="ch-bar chat"></div></div><span class="ch-stat">584 (92%)</span></div>
+            <div class="ch-row"><span class="ch-name">Email</span><div class="ch-bar-bg"><div class="ch-bar email"></div></div><span class="ch-stat">412 (87%)</span></div>
+            <div class="ch-row"><span class="ch-name">Voice</span><div class="ch-bar-bg"><div class="ch-bar voice"></div></div><span class="ch-stat">251 (84%)</span></div>
+          </div>
+          <div class="dash-card"><div class="dash-card-t">Resolution Rate</div>
+            <div class="res-rate"><span class="res-badge">87%</span><div class="res-bar-bg"><div class="res-bar"></div></div></div>
+            <div class="res-stats"><div class="res-stat"><span class="res-dot resolved"></span>Resolved: 1,089</div><div class="res-stat"><span class="res-dot escalated"></span>Escalated: 43</div></div>
+          </div>
+        </div>
+        <div class="dash-grid">
+          <div class="dash-card"><div class="dash-card-t">Top Issues</div>
+            <ol class="top-list"><li><span class="issue-num">1</span>Login authentication errors (AUTH_503)</li><li><span class="issue-num">2</span>Billing discrepancies and double charges</li><li><span class="issue-num">3</span>Feature request: Dark mode support</li><li><span class="issue-num">4</span>API rate limiting issues</li></ol>
+          </div>
+          <div class="dash-card"><div class="dash-card-t">AI Recommendations</div>
+            <ul class="top-list"><li><span class="rec-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></span>Increase server capacity for AUTH_503</li><li><span class="rec-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></span>Add automated billing reconciliation</li><li><span class="rec-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></span>Prioritize dark mode in Q2 roadmap</li><li><span class="rec-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></span>Review API rate limits for enterprise</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features"><div class="container">
+  <div class="sec-label"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>What's Included</div>
+  <h2 class="sec-heading">Everything for <em>AI-First</em> Customer Service</h2>
+  <p class="sec-desc">A production-ready platform with intelligent AI agents across every channel — built without a single line of code.</p>
+  <div class="feat-grid">
+    <div class="feat-card fin"><div class="feat-icon fi-chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>AI Live Chat Agent</h3><p>Real-time AI chat support that resolves queries instantly. Handles FAQs, troubleshooting, and account issues with human-like conversation.</p><div class="feat-tags"><span class="feat-tag">Natural Language</span><span class="feat-tag">Context-Aware</span><span class="feat-tag">24/7</span></div></div>
+    <div class="feat-card fin"><div class="feat-icon fi-voice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><h3>AI Voice Support</h3><p>Intelligent voice agent that understands caller intent, routes conversations, and resolves issues through natural speech.</p><div class="feat-tags"><span class="feat-tag">Speech Recognition</span><span class="feat-tag">Smart Routing</span></div></div>
+    <div class="feat-card fin"><div class="feat-icon fi-email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div><h3>AI Email Triage</h3><p>Automatically categorize, prioritize, and respond to customer emails. Drafts replies and escalates high-priority issues.</p><div class="feat-tags"><span class="feat-tag">Auto-Classify</span><span class="feat-tag">Draft Replies</span><span class="feat-tag">Priority Queue</span></div></div>
+    <div class="feat-card fin"><div class="feat-icon fi-sent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 20h.01"/><path d="M7 20v-4"/><path d="M12 20v-8"/><path d="M17 20V8"/><path d="M22 4v16"/></svg></div><h3>Real-Time Sentiment</h3><p>Monitor customer emotion across every interaction. Detect frustration and urgency in real-time for proactive escalation.</p><div class="feat-tags"><span class="feat-tag">Emotion Detection</span><span class="feat-tag">Urgency Scoring</span></div></div>
+    <div class="feat-card fin"><div class="feat-icon fi-dash"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div><h3>Analytics Dashboard</h3><p>Track resolution rates, CSAT scores, response times, and channel breakdown — with AI-generated recommendations.</p><div class="feat-tags"><span class="feat-tag">Real-Time KPIs</span><span class="feat-tag">AI Insights</span></div></div>
+    <div class="feat-card fin"><div class="feat-icon fi-kb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></div><h3>Knowledge Base</h3><p>Centralized KB that AI agents reference for accurate, consistent answers. Auto-suggests new articles from trending issues.</p><div class="feat-tags"><span class="feat-tag">Auto-Suggest</span><span class="feat-tag">Search</span><span class="feat-tag">Versioning</span></div></div>
+  </div>
+</div></section>
+
+<!-- HOW IT WORKS -->
+<section class="section" style="background:rgba(227,208,194,.18)"><div class="container" style="text-align:center">
+  <div class="sec-label" style="justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>How It Works</div>
+  <h2 class="sec-heading">Prompt to Production in <em>3 Steps</em></h2>
+  <p class="sec-desc" style="margin:0 auto">No drag-and-drop, no configuration, no code.</p>
+  <div class="steps-grid">
+    <div class="step fin"><div class="step-num">1</div><h3>Describe Your App</h3><p>Tell Architect what you want in plain English. Or start from this template.</p></div>
+    <div class="step fin"><div class="step-num">2</div><h3>Customize & Configure</h3><p>Adjust agents, escalation rules, knowledge base, and branding — all visually.</p></div>
+    <div class="step fin"><div class="step-num">3</div><h3>Deploy & Scale</h3><p>Go live instantly. Monitor analytics and let AI handle thousands of tickets.</p></div>
+  </div>
+</div></section>
+
+<!-- AGENTS -->
+<section class="section section-dark"><div class="container">
+  <div class="sec-label"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 8V4H8"/><rect x="8" y="8" width="8" height="8" rx="1"/><path d="M16 20v-4"/><path d="M8 20v-4"/></svg>Built-In AI Agents</div>
+  <h2 class="sec-heading">7 Agents, <em>Working Together</em></h2>
+  <p class="sec-desc">Purpose-built for each function, orchestrated as a unified team.</p>
+  <div class="agents-grid">
+    <div class="agent-card fin"><div class="agent-hdr"><div class="agent-avatar aa-chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><div class="agent-name">Chat Support</div><div class="agent-status"><span class="agent-status-dot"></span>Active</div></div></div><p class="agent-desc">Handles real-time conversations with context-aware responses. Resolves common queries and guides users through processes.</p><div class="agent-caps"><span class="agent-cap">Intent Detection</span><span class="agent-cap">Multi-Turn</span><span class="agent-cap">Human Handoff</span></div></div>
+    <div class="agent-card fin"><div class="agent-hdr"><div class="agent-avatar aa-voice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg></div><div><div class="agent-name">Voice Support</div><div class="agent-status"><span class="agent-status-dot"></span>Active</div></div></div><p class="agent-desc">Processes inbound voice calls with speech-to-text. Identifies caller intent and transfers to specialists when needed.</p><div class="agent-caps"><span class="agent-cap">Speech Recognition</span><span class="agent-cap">Call Routing</span></div></div>
+    <div class="agent-card fin"><div class="agent-hdr"><div class="agent-avatar aa-email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div><div><div class="agent-name">Email Triage</div><div class="agent-status"><span class="agent-status-dot"></span>Active</div></div></div><p class="agent-desc">Reads incoming emails, categorizes by urgency, drafts responses, and routes to appropriate teams.</p><div class="agent-caps"><span class="agent-cap">Auto-Classification</span><span class="agent-cap">SLA Tracking</span></div></div>
+    <div class="agent-card fin"><div class="agent-hdr"><div class="agent-avatar aa-sent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01"/><path d="M15 9h.01"/></svg></div><div><div class="agent-name">Sentiment Analysis</div><div class="agent-status"><span class="agent-status-dot"></span>Active</div></div></div><p class="agent-desc">Monitors all interactions to gauge emotional state. Flags negative patterns and triggers proactive intervention.</p><div class="agent-caps"><span class="agent-cap">Emotion Scoring</span><span class="agent-cap">Churn Prediction</span></div></div>
+    <div class="agent-card fin"><div class="agent-hdr"><div class="agent-avatar aa-analytics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div><div><div class="agent-name">Analytics Manager</div><div class="agent-status"><span class="agent-status-dot"></span>Active</div></div></div><p class="agent-desc">Aggregates data across all channels. Generates dashboards, reports, and actionable recommendations.</p><div class="agent-caps"><span class="agent-cap">KPI Tracking</span><span class="agent-cap">AI Insights</span></div></div>
+    <div class="agent-card fin"><div class="agent-hdr"><div class="agent-avatar aa-sender"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg></div><div><div class="agent-name">Email Sender</div><div class="agent-status"><span class="agent-status-dot"></span>Active</div></div></div><p class="agent-desc">Handles outbound communications — follow-ups, ticket updates, resolution confirmations, satisfaction surveys.</p><div class="agent-caps"><span class="agent-cap">Scheduled Sends</span><span class="agent-cap">Brand Voice</span></div></div>
+  </div>
+</div></section>
+
+<!-- STATS -->
+<section class="section"><div class="container" style="text-align:center">
+  <div class="sec-label" style="justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3v18h18"/><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"/></svg>Impact Metrics</div>
+  <h2 class="sec-heading">What AI Support <em>Delivers</em></h2>
+  <div class="stats-grid">
+    <div class="stat-card fin"><div class="stat-val">87%</div><div class="stat-lbl">Auto-Resolution Rate</div></div>
+    <div class="stat-card fin"><div class="stat-val">2m 34s</div><div class="stat-lbl">Avg. First Response</div></div>
+    <div class="stat-card fin"><div class="stat-val">4.6/5</div><div class="stat-lbl">Customer Satisfaction</div></div>
+    <div class="stat-card fin"><div class="stat-val">60%</div><div class="stat-lbl">Cost Reduction</div></div>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<section class="section" style="background:rgba(227,208,194,.18)"><div class="container" style="text-align:center">
+  <div class="sec-label" style="justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>FAQ</div>
+  <h2 class="sec-heading">Frequently <em>Asked</em></h2>
+  <div class="faq-list" style="text-align:left">
+    <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is an AI customer service portal?<span class="faq-tog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></span></div><div class="faq-a">An AI customer service portal uses AI agents to handle support across chat, voice, and email. It automates ticket resolution, provides sentiment analysis, and escalates complex issues to human agents — reducing response times and costs.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I build this without coding?<span class="faq-tog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></span></div><div class="faq-a">Yes. Architect generates the entire application from plain language. This template gives you a production-ready starting point with all agents, analytics, and admin panel — no code required.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">How does it compare to Zendesk or Intercom?<span class="faq-tog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></span></div><div class="faq-a">Traditional helpdesks require extensive configuration and separate AI add-ons. Architect's suite is AI-native — agents are the core, not bolted on. Omnichannel support, sentiment analysis, and automation in one platform, deployable in minutes.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I customize the AI agents?<span class="faq-tog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></span></div><div class="faq-a">Every agent is fully configurable — tone, escalation triggers, knowledge base references, response templates, and routing rules. You can also add custom agents for specialized workflows.</div></div>
+  </div>
+</div></section>
+
+<!-- CTA -->
+<section class="cta"><div class="container">
+  <div class="sec-label" style="justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg>Ready to Build?</div>
+  <h2 class="sec-heading">Launch Your AI Support Portal <em>Today</em></h2>
+  <p class="sec-desc" style="margin:0 auto 32px">Free template, no credit card, no code. Describe what you want and deploy.</p>
+  <div class="cta-actions">
+    <a href="https://www.architect.new/signup?template=ai-customer-service-suite" class="btn btn-dark btn-xl">Use This Template Free <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <a href="https://docs.architect.new" class="btn btn-ghost btn-lg">Read the Docs</a>
+  </div>
+</div></section>
+
+<footer class="footer">
+  <p>Built with <a href="https://www.architect.new">Architect</a> — The AI-Native App Builder &middot; &copy; 2026 Lyzr AI</p>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+  const o=new IntersectionObserver(entries=>{entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('vis'),i*50);o.unobserve(e.target)}});},{threshold:.1});
+  document.querySelectorAll('.fin').forEach(el=>o.observe(el));
+});
+</script>
+</body>
+</html>

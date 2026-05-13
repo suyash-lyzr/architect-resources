@@ -473,6 +473,95 @@ input {
   margin-top: 4px;
 }
 
+/* ───────── Landing Pages (rows) ───────── */
+.lp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 920px;
+}
+
+.lp-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 18px;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(227, 208, 194, 0.5);
+  border-radius: var(--radius);
+  transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+.lp-row:hover {
+  transform: translateY(-1px);
+  border-color: rgba(103, 63, 27, 0.45);
+  background: var(--bg-soft);
+  box-shadow: 0 6px 18px rgba(74, 47, 45, 0.07);
+}
+
+.lp-icon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: rgba(113, 81, 79, 0.1);
+  color: var(--ferra);
+  display: grid;
+  place-items: center;
+  margin-top: 2px;
+}
+
+.lp-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.lp-row-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2px;
+}
+
+.lp-row h3 {
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+.lp-tag {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ferra);
+  background: rgba(113, 81, 79, 0.1);
+  padding: 3px 8px;
+  border-radius: 20px;
+}
+
+.lp-row p {
+  font-size: 13px;
+  color: var(--text-sec);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.lp-arrow {
+  flex-shrink: 0;
+  color: var(--text-dim);
+  margin-top: 8px;
+  transition: color 0.15s, transform 0.15s;
+}
+
+.lp-row:hover .lp-arrow {
+  color: var(--text);
+  transform: translate(2px, -2px);
+}
+
 /* ───────── Empty ───────── */
 .empty {
   padding: 80px 20px;

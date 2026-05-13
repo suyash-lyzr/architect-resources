@@ -144,3 +144,135 @@ export const tutorialCategories: TutorialCategory[] = [
 ];
 
 export const useCaseCategoryList = ["Sales", "Outreach", "CRM"] as const;
+
+export type LandingCategory = "Comparison" | "Template" | "Audience" | "Topic";
+
+export interface LandingPage {
+  slug: string;
+  file: string;
+  title: string;
+  description: string;
+  category: LandingCategory;
+}
+
+export const landingPages: LandingPage[] = [
+  {
+    slug: "architect-vs-replit",
+    file: "architect-vs-replit.html",
+    title: "Architect vs Replit",
+    description:
+      "Compare the two leading AI app builders side by side — features, agents, no-code capabilities, pricing, and deployment.",
+    category: "Comparison",
+  },
+  {
+    slug: "architect-vs-lovable",
+    file: "architect-vs-lovable.html",
+    title: "Architect vs Lovable",
+    description:
+      "Compare AI app builders. Features, AI agents, pricing, deployment side by side.",
+    category: "Comparison",
+  },
+  {
+    slug: "architect-vs-bubble",
+    file: "architect-vs-bubble.html",
+    title: "Architect vs Bubble",
+    description:
+      "AI-native vs visual no-code. Features, AI agents, pricing, scalability side by side.",
+    category: "Comparison",
+  },
+  {
+    slug: "architect-vs-retool",
+    file: "architect-vs-retool.html",
+    title: "Architect vs Retool",
+    description:
+      "AI-native app building vs low-code internal tools. Features, AI agents, pricing side by side.",
+    category: "Comparison",
+  },
+  {
+    slug: "architect-vs-glide",
+    file: "architect-vs-glide.html",
+    title: "Architect vs Glide",
+    description:
+      "AI-native apps vs spreadsheet-based development. Features, AI agents, flexibility side by side.",
+    category: "Comparison",
+  },
+  {
+    slug: "ai-customer-service-suite-template",
+    file: "ai-customer-service-suite-template.html",
+    title: "AI Customer Service Suite Template",
+    description:
+      "Build an AI-powered omnichannel customer service portal with chat, voice, and email agents. Real-time sentiment analysis and auto-routing.",
+    category: "Template",
+  },
+  {
+    slug: "erp-template",
+    file: "erp-template.html",
+    title: "AI ERP Template",
+    description:
+      "Build an AI-powered ERP system with finance, HR, inventory, and operations modules. No code needed.",
+    category: "Template",
+  },
+  {
+    slug: "inventory-management-template",
+    file: "inventory-management-template.html",
+    title: "AI Inventory Management Template",
+    description:
+      "Real-time stock tracking, automated reordering, and analytics — all wired up with AI agents.",
+    category: "Template",
+  },
+  {
+    slug: "project-tracker-template",
+    file: "project-tracker-template.html",
+    title: "AI Project Tracker Template",
+    description:
+      "Task boards, timeline views, resource allocation, and progress analytics — powered by AI.",
+    category: "Template",
+  },
+  {
+    slug: "vendor-management-template",
+    file: "vendor-management-template.html",
+    title: "AI Vendor Management Template",
+    description:
+      "Supplier scoring, contract tracking, and performance analytics in a single AI-powered portal.",
+    category: "Template",
+  },
+  {
+    slug: "enterprise",
+    file: "enterprise.html",
+    title: "Architect for Enterprise",
+    description:
+      "Enterprise-grade AI app building at scale. Deploy agents, automate workflows, and build internal tools with security and compliance.",
+    category: "Audience",
+  },
+  {
+    slug: "for-founders",
+    file: "for-founders.html",
+    title: "Architect for Founders",
+    description:
+      "Ship AI-powered products in minutes, not months. Build complete applications from plain language — no dev team required.",
+    category: "Audience",
+  },
+  {
+    slug: "for-product-managers",
+    file: "for-product-managers.html",
+    title: "Architect for Product Managers",
+    description:
+      "Ship features without waiting for engineering. Build dashboards, portals, and internal tools from plain language.",
+    category: "Audience",
+  },
+  {
+    slug: "vibe-coding",
+    file: "vibe-coding.html",
+    title: "What is Vibe Coding?",
+    description:
+      "The AI-first way to build apps — describe what you want, let AI handle the rest. Learn how Architect enables vibe coding.",
+    category: "Topic",
+  },
+];
+
+export const landingCategoryList: LandingCategory[] = [
+  "Comparison",
+  "Template",
+  "Audience",
+  "Topic",
+];
